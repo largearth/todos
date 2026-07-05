@@ -1,4 +1,4 @@
-import { getTodos } from "../services/getTodos";
+import { getTodos } from "../api/getTodos";
 import { useQuery } from "@tanstack/react-query";
 
 export const useTodosQuery = () => {

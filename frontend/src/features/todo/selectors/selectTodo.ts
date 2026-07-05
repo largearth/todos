@@ -1,4 +1,4 @@
-import type { TodoResponse } from "../services/getTodo.type";
+import type { TodoResponse } from "../api/getTodo.type";
 import type { TodoSelector } from "./selectTodo.type";
 
 export const selectTodo = (data: TodoResponse): TodoSelector => ({
