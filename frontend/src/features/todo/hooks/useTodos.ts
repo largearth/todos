@@ -1,13 +1,10 @@
-import { getTodos } from "../services/getTodos";
+import { useTodosQuery } from "../queries/useTodosQuery";
 import { selectTodos } from "../selectors/selectTodos";
-import { useQuery } from "@tanstack/react-query";
 
 export const useTodos = () => {
-  const { data, isLoading, error } = useQuery({
-    queryKey: ["todos"],
-    queryFn: getTodos,
-    select: selectTodos,
-  });
+  const { data, isLoading, error } = useTodosQuery();
 
-  return { data, isLoading, error };
+  const todos = selectTodos(data ?? []);
+
+  return { todos, isLoading, error };
 };
