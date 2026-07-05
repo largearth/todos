@@ -1,4 +1,4 @@
-import type { TodosResponse } from "../queries/getTodos.type";
+import type { TodosResponse } from "../services/getTodos.type";
 import { selectTodo } from "./selectTodo";
 import type { TodosSelector } from "./selectTodos.type";
 

@@ -1,10 +1,11 @@
+import { memo } from "react";
 import type { TodoSelector } from "../selectors/selectTodo.type";
 
 type Props = TodoSelector & {
   // onChecked: () => void;
 };
 
-export function Todo({
+export const Todo = memo(function Todo({
   id,
   title,
   completed,
@@ -12,8 +13,8 @@ export function Todo({
 }: Props) {
   return (
     <li>
-      <input id={id} type="checkbox" checked={completed} />
+      <input id={id} type="checkbox" checked={completed} onChange={() => {}} />
       <span>{title}</span>
     </li>
   );
-}
+});

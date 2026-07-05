@@ -1,16 +1,5 @@
-import { Todos } from "./features/todos/components/Todos";
-import { useTodos } from "./features/todos/hooks/useTodos";
+import { TodoListPage } from "./features/todo/pages/TodoListPage";
 
 export default function App() {
-  const { todos } = useTodos();
-
-  if (!todos) {
-    return null;
-  }
-
-  return (
-    <>
-      <Todos todos={todos} />
-    </>
-  );
+  return <TodoListPage />;
 }

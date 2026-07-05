@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getTodo } from "../queries/getTodo";
+import { getTodo } from "../services/getTodo";
 import type { TodoSelector } from "../selectors/selectTodo.type";
 import { selectTodo } from "../selectors/selectTodo";
 

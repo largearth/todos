@@ -6,7 +6,6 @@ export const getTodo = async (id: number): Promise<TodoResponse> => {
       `https://jsonplaceholder.typicode.com/todos/${id}`,
     );
     const data = await response.json();
-    console.log("getTodo data", data);
     return data;
   } catch (error) {
     // TODO: エラー時の型をどうするか要確認。
